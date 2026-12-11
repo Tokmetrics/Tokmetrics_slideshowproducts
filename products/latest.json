@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T08:43:48Z",
-  "date": "2026-12-10",
+  "updated": "2026-12-11T06:29:43+00:00",
+  "date": "2026-12-11",
   "country": "GB",
   "source": "TokMetrics daily product list (UK).",
   "lists": {
@@ -63,7 +63,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729999079055268539",
       "priceHint": "£434.00",
       "commission": "5%",
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/7fbcbe3f4db94dceb5f1ddea1e639960~tplv-t5fjg24jzw-crop-webp:800:800.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 6,
@@ -96,7 +96,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729867457636899552",
       "priceHint": "£17.00",
       "commission": "12%",
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/b50c20ea87af48e4b71ec801c2fa6fed~tplv-t5fjg24jzw-crop-webp:800:1066.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 9,
@@ -173,7 +173,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729769625610591035",
       "priceHint": "£194.99",
       "commission": "5%",
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/3cc439fdbb104d608d5dce16019fbf6a~tplv-t5fjg24jzw-crop-webp:800:800.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 16,
@@ -283,7 +283,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729939851473885667",
       "priceHint": "£29.90",
       "commission": "15%",
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/40509caf3fa64786956ab5b07feecc82~tplv-t5fjg24jzw-crop-webp:800:800.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 26,
