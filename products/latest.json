@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T09:12:14Z",
-  "date": "2026-12-15",
+  "updated": "2026-12-16T06:19:33Z",
+  "date": "2026-12-16",
   "country": "GB",
   "source": "TokMetrics daily product list (UK).",
   "lists": {
@@ -41,7 +41,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729975382244301594",
       "priceHint": "£59.90",
       "commission": null,
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/cc63864ca4ef4b83bc39b927ac8db1ca~tplv-t5fjg24jzw-crop-webp:800:800.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 4,
@@ -63,7 +63,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729952375943698677",
       "priceHint": "£14.99",
       "commission": "6%",
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/4b5f59fe21854be4bee94855411e00a9~tplv-t5fjg24jzw-crop-webp:800:800.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 6,
@@ -107,7 +107,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1730026842138843863",
       "priceHint": "£13.99",
       "commission": null,
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/93c49c295eb246eb8d64cf3952f45013~tplv-t5fjg24jzw-crop-webp:800:800.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 10,
@@ -118,7 +118,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1730031170534218129",
       "priceHint": "£40.00",
       "commission": null,
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/2d95ef9925444da0a19c90d76bbad4ca~tplv-t5fjg24jzw-crop-webp:800:800.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 11,
@@ -129,7 +129,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729961706787215678",
       "priceHint": "£24.86",
       "commission": "12%",
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/3aa933c0a4ad4cc489f025f33a9cb681~tplv-t5fjg24jzw-crop-webp:800:800.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 12,
@@ -272,7 +272,7 @@
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729939851473885667",
       "priceHint": "£29.66",
       "commission": "15%",
-      "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/40509caf3fa64786956ab5b07feecc82~tplv-t5fjg24jzw-crop-webp:800:800.webp?dr=11209&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=no1a&from=3376456192"
+      "image": null
     },
     {
       "rank": 25,
